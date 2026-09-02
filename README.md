@@ -18,11 +18,11 @@
 
 ## 👋 Sobre mim
 
-Sou formado em Ciência da Computação pelo Centro Universitário FEI, com experiência profissional em QA e suporte, além de experiência em projetos acadêmicos envolvendo diferentes frentes da tecnologia, como desenvolvimento front-end, back-end, qualidade de software, segurança da informação, UI/UX e engenharia de software.
+Sou graduado em Ciência da Computação pelo Centro Universitário FEI, com experiência profissional em Qualidade de Software (QA) e suporte, incluindo testes manuais e automatizados, documentação, análise de chamados e validação de funcionalidades.
 
-Tenho interesse em desenvolvimento de software, segurança da informação, qualidade de produto e análise de dados. Gosto de aprender, organizar ideias e transformar problemas em soluções úteis, unindo curiosidade, responsabilidade, atenção aos detalhes e evolução constante.
+Também possuo experiência prática em desenvolvimento de software por meio de projetos envolvendo front-end, back-end, APIs REST, bancos de dados e testes. Gosto de aprender, organizar ideias e transformar problemas em soluções úteis, unindo curiosidade, responsabilidade, atenção aos detalhes e evolução constante.
 
-Atualmente estou organizando meus projetos, estudos e presença profissional em tecnologia. Para conhecer melhor minha trajetória, experiências e projetos principais, acesse meu portfólio pessoal:
+Atualmente busco oportunidades em Qualidade de Software (QA) e Desenvolvimento de Software. Para conhecer melhor minha trajetória, experiências e principais projetos, acesse meu portfólio pessoal:
 
 🌐 **[www.iagorosa.com](https://www.iagorosa.com)**
 
@@ -30,12 +30,10 @@ Atualmente estou organizando meus projetos, estudos e presença profissional em 
 
 ## 🚀 Áreas de interesse
 
-* 👨‍💻 Desenvolvimento de software
-* 🔐 Segurança da informação
 * 🧪 Quality Assurance e testes de software
-* 📊 Análise de dados
+* 👨‍💻 Desenvolvimento de software
 * 📚 Engenharia de software e boas práticas
-* 🎨 Qualidade de produto, experiência do usuário e melhoria contínua
+* 🔄 Qualidade, melhoria contínua e evolução de produtos
 
 <br/>
 
@@ -45,29 +43,29 @@ Atualmente estou organizando meus projetos, estudos e presença profissional em 
 
 <div align="left">
 
-`JavaScript` • `Java` • `Python` • `C` • `C#` • `C++`
+`JavaScript` • `TypeScript` • `Java` • `Python` • `C` • `SQL`
 
-`HTML` • `CSS` • `React` • `Next.js` • `Node.js` • `Express`
+`HTML` • `CSS` • `React` • `Next.js` • `Node.js` • `Express` • `APIs REST`
 
-`MongoDB` • `PostgreSQL` • `SQLite` • `Supabase` • `Firebase`
+`PostgreSQL` • `MongoDB` • `SQLite`
 
-`Cypress` • `Testes manuais` • `Testes automatizados` • `Casos de teste` • `Relatórios de bugs`
+`Cypress` • `Vitest` • `Supertest` • `k6` • `Testes manuais` • `Testes automatizados` • `Testes funcionais` • `Testes de regressão`
 
-`Git` • `GitHub` • `GitLab` • `Jira` • `Xray` • `Taiga` • `Notion` • `Trello`
+`Git` • `GitHub` • `GitLab` • `CI/CD` • `Jira` • `Xray` • `Linux` • `Scrum` • `Kanban`
 
 </div>
 
 <br/>
 
-Além das tecnologias e ferramentas listadas, também tive contato com outras tecnologias, ferramentas e práticas ao longo da graduação, projetos acadêmicos, estudos e experiências práticas.
+Além das tecnologias e ferramentas listadas, também tive contato com outros conceitos, práticas e ferramentas ao longo da graduação, projetos, estudos e experiências profissionais.
 
 <br/>
 
 ## 🎯 Momento atual
 
-* Atualizando e organizando meus projetos públicos.
-* Evoluindo meus estudos em desenvolvimento de software, segurança da informação, QA e dados.
-* Construindo uma presença profissional mais centralizada por meio do meu portfólio, LinkedIn e GitHub.
+* Buscando oportunidades em Qualidade de Software (QA) e Desenvolvimento de Software.
+* Aprofundando meus conhecimentos técnicos e colocando-os em prática por meio de estudos e projetos.
+* Evoluindo projetos como o Goriah e mantendo meu portfólio, LinkedIn e GitHub atualizados.
 
 <br/>
 
